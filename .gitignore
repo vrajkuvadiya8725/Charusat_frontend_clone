@@ -2,3 +2,11 @@ node_modules/
 dist/
 .vscode/
 *.log
+*.mp4
+*.mov
+*.avi
+*.zip
+*.rar
+*.jpg
+*.png
+*.jpeg
